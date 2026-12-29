@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "account": "MgslabSjy",
+  "profile_repo": "MgslabSjy",
+  "default_visibility": "private",
+  "updated_at": "2026-12-29T09:07:53Z",
+  "groups": [
+    {
+      "id": "chongqing",
+      "title": "chongqing（独立项目）",
+      "description": "独立于其他项目的前端：已完成版本与 3D 开发中版本，分别作为独立仓库提交。"
+    },
+    {
+      "id": "yizhangtu",
+      "title": "一图通（联合部署组）",
+      "description": "编号 3–7 部署时作为一体运行，但分为多个私有 git 仓库提交；详细说明待补充。"
+    },
+    {
+      "id": "other",
+      "title": "其他保留项（仅登记）",
+      "description": "先登记、暂不拆分与提交的项目。"
+    }
+  ],
+  "numbering": [
+    {
+      "no": 1,
+      "id": "cq-smart-site-selection",
+      "name": "chongqing/cq-smart-site-selection",
+      "group": "chongqing",
+      "status": "completed",
+      "note": "chongqing 已完成并部署的版本（冻结，不再改动）；将作为独立私有仓库提交。"
+    },
+    {
+      "no": 2,
+      "id": "cq-smart-site-selection-3d",
+      "name": "chongqing/cq-smart-site-selection-3d",
+      "group": "chongqing",
+      "status": "active",
+      "note": "chongqing 3D 版本，仍在开发修改；将作为独立私有仓库提交。"
+    },
+    {
+      "no": 3,
+      "id": "yizhangtu_runtime",
+      "name": "yizhangtu_runtime",
+      "group": "yizhangtu",
+      "status": "active",
+      "note": "dsca4.tar 的运行时源码，一个整体；大文件与模块待逐个对接后提交。"
+    },
+    {
+      "no": 4,
+      "id": "yizhangtu_toolbox",
+      "name": "yizhangtu_toolbox",
+      "group": "yizhangtu",
+      "status": "completed",
+      "note": "GeoToolkit 完整版（更新滞后），当作完成版本提交；拟为 geotoolkit 仓库 main 分支。"
+    },
+    {
+      "no": 5,
+      "id": "yizhangtu_toolbox_yanshou",
+      "name": "yizhangtu_toolbox_yanshou",
+      "group": "yizhangtu",
+      "status": "active",
+      "note": "GeoToolkit 从 toolbox 分出的最新版（验收版）；拟为 geotoolkit 仓库新分支 yanshou。"
+    },
+    {
+      "no": 6,
+      "id": "yizhangtu_toolbox_yanshou_go_server",
+      "name": "yizhangtu_toolbox_yanshou_go_server",
+      "group": "yizhangtu",
+      "status": "active",
+      "note": "从 yanshou 独立出来的 Go 服务（含内嵌前端 redline-monitor-frontend）；独立私有仓库。"
+    },
+    {
+      "no": 7,
+      "id": "dscaEnhanced.zip",
+      "name": "inbox/dscaEnhanced.zip",
+      "group": "yizhangtu",
+      "status": "pending",
+      "note": "一图通联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。"
+    },
+    {
+      "no": 8,
+      "id": "desktopTools",
+      "name": "desktopTools",
+      "group": "other",
+      "status": "recorded",
+      "note": "基于 Electron 的工具，包内为打包产物（无工程源码）；先登记，暂不改。"
+    },
+    {
+      "no": 9,
+      "id": "yizhangtu_docker_app",
+      "name": "yizhangtu_docker_app",
+      "group": "other",
+      "status": "recorded",
+      "note": "dsca4.tar 启动相关文件与真实在用服务的数据；先登记，暂不改、不入库。"
+    }
+  ],
+  "relations": [
+    {
+      "id": "chongqing",
+      "title": "chongqing（独立项目）",
+      "members": [
+        "#1 cq-smart-site-selection（已完成）",
+        "#2 cq-smart-site-selection-3d（开发中）"
+      ],
+      "note": "独立于其他项目。#1 为已完成并部署的版本（冻结，不再改动），#2 为开发中的 3D 版本，两者分别作为独立仓库提交。"
+    },
+    {
+      "id": "yizhangtu",
+      "title": "一图通联合部署组（一体部署、多仓提交）",
+      "members": [
+        "#3 yizhangtu_runtime",
+        "#4 yizhangtu_toolbox（GeoToolkit 完成版）",
+        "#5 yizhangtu_toolbox_yanshou（GeoToolkit 验收版）",
+        "#6 yizhangtu_toolbox_yanshou_go_server",
+        "#7 dscaEnhanced.zip"
+      ],
+      "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交；各组件对应关系与 #7 的说明待账号持有人后续补充。",
+      "pending": true
+    }
+  ],
+  "projects": [],
+  "note": "个人资料仓库 MgslabSjy/MgslabSjy 是唯一主入口；除它以外，所有项目仓库默认 private；项目关系见 relations，沟通用项目编号见 numbering（对应 plans/NN-xxx/README.md）。"
+}

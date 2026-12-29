@@ -2,25 +2,55 @@
 
 # 你好，我是 MgslabSjy 👋
 
-**项目总主页**：[mgslabsjy.github.io/home](https://mgslabsjy.github.io/home/)
+**项目总入口** · 项目编号、项目关系与项目一览都在本页
 
-[🚀 项目主页](https://mgslabsjy.github.io/home/) · [🗂 home 仓库](https://github.com/MgslabSjy/home) · [📖 关于本站](https://mgslabsjy.github.io/home/about.html)
+[🧭 项目编号](#-项目编号) · [🧩 项目关系](#-项目关系) · [📌 项目一览](#-项目一览)
 
 </div>
 
 ---
 
-> 🤖 **AI 生成声明**：本资料页、项目主页与项目文档由 AI 助手 **Freecode** 协助整理、生成与维护；拆解方案与发布均经账号持有人确认。
+> 🤖 **AI 生成声明**：本资料页、项目页面与项目文档由 AI 助手 **Freecode** 协助整理、生成与维护；拆解方案与发布均经账号持有人确认。
+
+## 🧭 项目编号
+
+后续每个编号单独开一个对话梳理，直接报编号即可（例如“4 号项目”）。
+
+| 编号 | 项目 | 分组 | 状态 | 说明 |
+| --- | --- | --- | --- | --- |
+| 01 | `chongqing/cq-smart-site-selection` | chongqing | completed | chongqing 已完成并部署的版本（冻结，不再改动）；将作为独立私有仓库提交。 |
+| 02 | `chongqing/cq-smart-site-selection-3d` | chongqing | active | chongqing 3D 版本，仍在开发修改；将作为独立私有仓库提交。 |
+| 03 | `yizhangtu_runtime` | yizhangtu | active | dsca4.tar 的运行时源码，一个整体；大文件与模块待逐个对接后提交。 |
+| 04 | `yizhangtu_toolbox` | yizhangtu | completed | GeoToolkit 完整版（更新滞后），当作完成版本提交；拟为 geotoolkit 仓库 main 分支。 |
+| 05 | `yizhangtu_toolbox_yanshou` | yizhangtu | active | GeoToolkit 从 toolbox 分出的最新版（验收版）；拟为 geotoolkit 仓库新分支 yanshou。 |
+| 06 | `yizhangtu_toolbox_yanshou_go_server` | yizhangtu | active | 从 yanshou 独立出来的 Go 服务（含内嵌前端 redline-monitor-frontend）；独立私有仓库。 |
+| 07 | `inbox/dscaEnhanced.zip` | yizhangtu | pending | 一图通联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。 |
+| 08 | `desktopTools` | other | recorded | 基于 Electron 的工具，包内为打包产物（无工程源码）；先登记，暂不改。 |
+| 09 | `yizhangtu_docker_app` | other | recorded | dsca4.tar 启动相关文件与真实在用服务的数据；先登记，暂不改、不入库。 |
+
+共 **9** 个编号项目。
+
+## 🧩 项目关系
+
+### chongqing（独立项目）
+
+- **成员**：`#1 cq-smart-site-selection（已完成）`、`#2 cq-smart-site-selection-3d（开发中）`
+- **备注**：独立于其他项目。#1 为已完成并部署的版本（冻结，不再改动），#2 为开发中的 3D 版本，两者分别作为独立仓库提交。
+
+### 一图通联合部署组（一体部署、多仓提交）（说明待补充）
+
+- **成员**：`#3 yizhangtu_runtime`、`#4 yizhangtu_toolbox（GeoToolkit 完成版）`、`#5 yizhangtu_toolbox_yanshou（GeoToolkit 验收版）`、`#6 yizhangtu_toolbox_yanshou_go_server`、`#7 dscaEnhanced.zip`
+- **备注**：部署时作为一体运行，但拆分为多个独立私有 git 仓库提交；各组件对应关系与 #7 的说明待账号持有人后续补充。
 
 ## 📌 项目一览
 
-项目正在整备中，敬请期待。上线后这里会自动列出全部分组目录、每个仓库的说明与最新 Release。
+项目仓库正在整备中。目前已登记 **9** 个编号项目（见上方 [项目编号](#-项目编号)）；建仓并发布后，这里会自动补充仓库说明与最新 Release 链接。
 
-## 🗂 这里有什么
+## 📖 说明
 
-- **项目主页**：按大项目分组展示每个仓库的说明、链接与最新 Release，由 AI 根据注册表自动生成。
-- **home 仓库**：存放项目注册表 `registry/projects.json` 与门户页面。
-- **可见性**：除 `home` 与本资料仓库外，其余项目仓库均为**私有**，需要 MgslabSjy 账号权限才能访问。
+- **唯一主入口**：本资料仓库 `MgslabSjy/MgslabSjy` 是项目的唯一主入口，保存注册表 `registry/projects.json` 并由 AI 自动生成本页。
+- **可见性**：除本资料仓库外，其余项目仓库均为**私有**，需要 MgslabSjy 账号权限才能访问。
+- **维护方式**：更新注册表后运行 `bun scripts/profile-build.mjs`，再提交并推送本仓库即可刷新本页。
 
 ---
 
