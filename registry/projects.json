@@ -3,7 +3,7 @@
   "account": "MgslabSjy",
   "profile_repo": "MgslabSjy",
   "default_visibility": "private",
-  "updated_at": "2026-12-29T09:07:53Z",
+  "updated_at": "2026-12-29T09:36:20Z",
   "groups": [
     {
       "id": "chongqing",
@@ -28,7 +28,7 @@
       "name": "chongqing/cq-smart-site-selection",
       "group": "chongqing",
       "status": "completed",
-      "note": "chongqing 已完成并部署的版本（冻结，不再改动）；将作为独立私有仓库提交。"
+      "note": "chongqing 已完成并部署的版本（冻结，不再改动）；已作为独立私有仓库 MgslabSjy/CqSmartSite 提交，并发布 v1.0.0；保持 private。"
     },
     {
       "no": 2,
@@ -100,10 +100,10 @@
       "id": "chongqing",
       "title": "chongqing（独立项目）",
       "members": [
-        "#1 cq-smart-site-selection（已完成）",
+        "#1 CqSmartSite（cq-smart-site-selection，已完成并发布 v1.0.0）",
         "#2 cq-smart-site-selection-3d（开发中）"
       ],
-      "note": "独立于其他项目。#1 为已完成并部署的版本（冻结，不再改动），#2 为开发中的 3D 版本，两者分别作为独立仓库提交。"
+      "note": "独立于其他项目。#1 为已完成并部署的版本（冻结，不再改动），已提交至私有仓库 MgslabSjy/CqSmartSite 并发布 v1.0.0；#2 为开发中的 3D 版本，另行作为独立仓库提交。"
     },
     {
       "id": "yizhangtu",
@@ -119,6 +119,32 @@
       "pending": true
     }
   ],
-  "projects": [],
+  "projects": [
+    {
+      "id": "cq-smart-site-selection",
+      "no": 1,
+      "name": "CqSmartSite",
+      "repoName": "MgslabSjy/CqSmartSite",
+      "repo": "https://github.com/MgslabSjy/CqSmartSite",
+      "group": "chongqing",
+      "description": "产业选址智能体（一期）· 重庆智慧选址 —— 已完成并部署版本的冻结归档（Vue 3 + Vite + TypeScript + MapLibre GL）",
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "url": "https://github.com/MgslabSjy/CqSmartSite/releases/tag/v1.0.0"
+      },
+      "visibility": "private",
+      "tags": [
+        "vue3",
+        "vite",
+        "typescript",
+        "maplibre-gl",
+        "smart-site-selection",
+        "chongqing",
+        "geospatial"
+      ],
+      "status": "completed",
+      "added_at": "2026-12-29"
+    }
+  ],
   "note": "个人资料仓库 MgslabSjy/MgslabSjy 是唯一主入口；除它以外，所有项目仓库默认 private；项目关系见 relations，沟通用项目编号见 numbering（对应 plans/NN-xxx/README.md）。"
 }

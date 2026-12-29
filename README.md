@@ -18,7 +18,7 @@
 
 | 编号 | 项目 | 分组 | 状态 | 说明 |
 | --- | --- | --- | --- | --- |
-| 01 | `chongqing/cq-smart-site-selection` | chongqing | completed | chongqing 已完成并部署的版本（冻结，不再改动）；将作为独立私有仓库提交。 |
+| 01 | `chongqing/cq-smart-site-selection` | chongqing | completed | chongqing 已完成并部署的版本（冻结，不再改动）；已作为独立私有仓库 MgslabSjy/CqSmartSite 提交，并发布 v1.0.0；保持 private。 |
 | 02 | `chongqing/cq-smart-site-selection-3d` | chongqing | active | chongqing 3D 版本，仍在开发修改；将作为独立私有仓库提交。 |
 | 03 | `yizhangtu_runtime` | yizhangtu | active | dsca4.tar 的运行时源码，一个整体；大文件与模块待逐个对接后提交。 |
 | 04 | `yizhangtu_toolbox` | yizhangtu | completed | GeoToolkit 完整版（更新滞后），当作完成版本提交；拟为 geotoolkit 仓库 main 分支。 |
@@ -34,8 +34,8 @@
 
 ### chongqing（独立项目）
 
-- **成员**：`#1 cq-smart-site-selection（已完成）`、`#2 cq-smart-site-selection-3d（开发中）`
-- **备注**：独立于其他项目。#1 为已完成并部署的版本（冻结，不再改动），#2 为开发中的 3D 版本，两者分别作为独立仓库提交。
+- **成员**：`#1 CqSmartSite（cq-smart-site-selection，已完成并发布 v1.0.0）`、`#2 cq-smart-site-selection-3d（开发中）`
+- **备注**：独立于其他项目。#1 为已完成并部署的版本（冻结，不再改动），已提交至私有仓库 MgslabSjy/CqSmartSite 并发布 v1.0.0；#2 为开发中的 3D 版本，另行作为独立仓库提交。
 
 ### 一图通联合部署组（一体部署、多仓提交）（说明待补充）
 
@@ -44,7 +44,15 @@
 
 ## 📌 项目一览
 
-项目仓库正在整备中。目前已登记 **9** 个编号项目（见上方 [项目编号](#-项目编号)）；建仓并发布后，这里会自动补充仓库说明与最新 Release 链接。
+### chongqing（独立项目）
+
+独立于其他项目的前端：已完成版本与 3D 开发中版本，分别作为独立仓库提交。
+
+| 仓库 | 说明 | 最新版本 |
+| --- | --- | --- |
+| [MgslabSjy/CqSmartSite](https://github.com/MgslabSjy/CqSmartSite) | 产业选址智能体（一期）· 重庆智慧选址 —— 已完成并部署版本的冻结归档（Vue 3 + Vite + TypeScript + MapLibre GL） | [v1.0.0](https://github.com/MgslabSjy/CqSmartSite/releases/tag/v1.0.0) |
+
+共 **1** 个已发布的仓库。
 
 ## 📖 说明
 
