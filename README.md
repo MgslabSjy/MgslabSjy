@@ -22,7 +22,7 @@
 | 02 | `chongqing/cq-smart-site-selection-3d` | chongqing | active | chongqing 3D 版本，仍在开发修改；已作为独立私有仓库 MoganGeoLab/CqSmartSite3D 提交（当前为开发中快照，未发 Release）；保持 private。 |
 | 03 | `yizhangtu_runtime` | yizhangtu | active | dsca4.tar 的运行时源码（一个整体）；已提交为私有仓库 MoganGeoLab/DscaPyRunTime（2026-12-30，未发 Release）；8 个 >50MB 大文件与 tester 测试附件不入库（已记录到 .gitignore，留在原包）；保持 private。 |
 | 04 | `yizhangtu_toolbox` | yizhangtu | completed | DscaToolbox · DSCA 开发与工具调用平台（原名 GeoToolkit，完成版、更新滞后）；已提交为私有仓库 MoganGeoLab/DscaToolboxFrontend（2026-12-30，未发 Release）；天地图 token 以占位符入库；保持 private。 |
-| 05 | `yizhangtu_toolbox_yanshou` | yizhangtu | active | GeoToolkit 从 toolbox 分出的最新版（验收版）；拟为 geotoolkit 仓库新分支 yanshou。 |
+| 05 | `yizhangtu_toolbox_yanshou` | yizhangtu | active | DscaToolbox · DSCA 开发与工具调用平台（验收版，原名 GeoToolkit；从 toolbox 分出的最新版）；已作为独立私有仓库 MoganGeoLab/DscaToolboxFrontendPro 提交（2026-12-30，未发 Release；非 #4 的 yanshou 分支）；node_modules/dist/_backup/自身 zip/docs.zip/测试报告 PDF 不入库；天地图 token 以占位符入库；保持 private。 |
 | 06 | `yizhangtu_toolbox_yanshou_go_server` | yizhangtu | active | 从 yanshou 独立出来的 Go 服务（含内嵌前端 redline-monitor-frontend）；独立私有仓库。 |
 | 07 | `inbox/dscaEnhanced.zip` | yizhangtu | pending | 动态服务计算联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。 |
 | 08 | `desktopTools` | other | recorded | 基于 Electron 的工具，包内为打包产物（无工程源码）；先登记，暂不改。 |
@@ -39,7 +39,7 @@
 
 ### 动态服务计算联合部署组（一体部署、多仓提交）（说明待补充）
 
-- **成员**：`#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）`、`#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）`、`#5 yizhangtu_toolbox_yanshou（GeoToolkit 验收版）`、`#6 yizhangtu_toolbox_yanshou_go_server`、`#7 dscaEnhanced.zip`
+- **成员**：`#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）`、`#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）`、`#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）`、`#6 yizhangtu_toolbox_yanshou_go_server`、`#7 dscaEnhanced.zip`
 - **备注**：部署时作为一体运行，但拆分为多个独立私有 git 仓库提交；各组件对应关系与 #7 的说明待账号持有人后续补充。
 
 ## 📌 项目一览
@@ -61,8 +61,9 @@
 | --- | --- | --- |
 | [MoganGeoLab/DscaPyRunTime](https://github.com/MoganGeoLab/DscaPyRunTime) | DSCA 服务 python 计算运行时（yizhangtu_runtime）—— WebSocket 客户端计算 worker + 空间分析算法集（baseServer / cloudEvent / dscServer / dsc / algs）；8 个大文件与 tester 测试附件不入库 | — |
 | [MoganGeoLab/DscaToolboxFrontend](https://github.com/MoganGeoLab/DscaToolboxFrontend) | DscaToolbox · DSCA 开发与工具调用平台（yizhangtu_toolbox，完成版）—— 工具箱 + 在线开发 + 文件管理 + 影像对比（Vue 3 + Element Plus + MapLibre GL）；天地图 token 以占位符入库 | — |
+| [MoganGeoLab/DscaToolboxFrontendPro](https://github.com/MoganGeoLab/DscaToolboxFrontendPro) | DscaToolbox · DSCA 开发与工具调用平台（验收版，yizhangtu_toolbox_yanshou）—— 工具箱 + 在线开发 + 文件管理 + 影像对比（Vue 3 + Element Plus + MapLibre GL）；天地图 token 以占位符入库 | — |
 
-共 **4** 个已发布的仓库。
+共 **5** 个已发布的仓库。
 
 ## 📖 说明
 

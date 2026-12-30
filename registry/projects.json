@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-30T01:21:19Z",
+  "updated_at": "2026-12-30T01:32:27Z",
   "groups": [
     {
       "id": "chongqing",
@@ -61,7 +61,7 @@
       "name": "yizhangtu_toolbox_yanshou",
       "group": "yizhangtu",
       "status": "active",
-      "note": "GeoToolkit 从 toolbox 分出的最新版（验收版）；拟为 geotoolkit 仓库新分支 yanshou。"
+      "note": "DscaToolbox · DSCA 开发与工具调用平台（验收版，原名 GeoToolkit；从 toolbox 分出的最新版）；已作为独立私有仓库 MoganGeoLab/DscaToolboxFrontendPro 提交（2026-12-30，未发 Release；非 #4 的 yanshou 分支）；node_modules/dist/_backup/自身 zip/docs.zip/测试报告 PDF 不入库；天地图 token 以占位符入库；保持 private。"
     },
     {
       "no": 6,
@@ -112,7 +112,7 @@
       "members": [
         "#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）",
         "#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）",
-        "#5 yizhangtu_toolbox_yanshou（GeoToolkit 验收版）",
+        "#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）",
         "#6 yizhangtu_toolbox_yanshou_go_server",
         "#7 dscaEnhanced.zip"
       ],
@@ -207,7 +207,7 @@
       "tags": [
         "yizhangtu",
         "dsca",
-        "geotoolkit",
+        "dscatoolbox",
         "vue3",
         "element-plus",
         "maplibre-gl",
@@ -217,6 +217,31 @@
         "frontend"
       ],
       "status": "completed",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "yizhangtu_toolbox_yanshou",
+      "no": 5,
+      "name": "DscaToolboxFrontendPro",
+      "repoName": "MoganGeoLab/DscaToolboxFrontendPro",
+      "repo": "https://github.com/MoganGeoLab/DscaToolboxFrontendPro",
+      "owner": "MoganGeoLab",
+      "group": "yizhangtu",
+      "description": "DscaToolbox · DSCA 开发与工具调用平台（验收版，yizhangtu_toolbox_yanshou）—— 工具箱 + 在线开发 + 文件管理 + 影像对比（Vue 3 + Element Plus + MapLibre GL）；天地图 token 以占位符入库",
+      "visibility": "private",
+      "tags": [
+        "yizhangtu",
+        "dsca",
+        "dscatoolbox",
+        "vue3",
+        "element-plus",
+        "maplibre-gl",
+        "geospatial",
+        "remote-sensing",
+        "toolbox",
+        "frontend"
+      ],
+      "status": "active",
       "added_at": "2026-12-30"
     }
   ],
