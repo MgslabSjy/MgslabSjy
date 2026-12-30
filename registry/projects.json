@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-30T01:10:04Z",
+  "updated_at": "2026-12-30T01:21:19Z",
   "groups": [
     {
       "id": "chongqing",
@@ -53,7 +53,7 @@
       "name": "yizhangtu_toolbox",
       "group": "yizhangtu",
       "status": "completed",
-      "note": "GeoToolkit 完整版（更新滞后），当作完成版本；已提交为私有仓库 MoganGeoLab/DscaToolboxFrontend（2026-12-30，未发 Release）；天地图 token 以占位符入库；保持 private。"
+      "note": "DscaToolbox · DSCA 开发与工具调用平台（原名 GeoToolkit，完成版、更新滞后）；已提交为私有仓库 MoganGeoLab/DscaToolboxFrontend（2026-12-30，未发 Release）；天地图 token 以占位符入库；保持 private。"
     },
     {
       "no": 5,
@@ -111,7 +111,7 @@
       "title": "动态服务计算联合部署组（一体部署、多仓提交）",
       "members": [
         "#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）",
-        "#4 DscaToolboxFrontend（yizhangtu_toolbox，GeoToolkit 完成版，已提交私有仓库，未发 Release）",
+        "#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）",
         "#5 yizhangtu_toolbox_yanshou（GeoToolkit 验收版）",
         "#6 yizhangtu_toolbox_yanshou_go_server",
         "#7 dscaEnhanced.zip"
@@ -202,7 +202,7 @@
       "repo": "https://github.com/MoganGeoLab/DscaToolboxFrontend",
       "owner": "MoganGeoLab",
       "group": "yizhangtu",
-      "description": "GeoToolkit 地理计算工具集前端（yizhangtu_toolbox，完成版）—— 工具箱 + 在线开发 + 文件管理 + 影像对比（Vue 3 + Element Plus + MapLibre GL）；天地图 token 以占位符入库",
+      "description": "DscaToolbox · DSCA 开发与工具调用平台（yizhangtu_toolbox，完成版）—— 工具箱 + 在线开发 + 文件管理 + 影像对比（Vue 3 + Element Plus + MapLibre GL）；天地图 token 以占位符入库",
       "visibility": "private",
       "tags": [
         "yizhangtu",
