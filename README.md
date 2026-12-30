@@ -59,7 +59,7 @@
 
 | 仓库 | 说明 | 最新版本 |
 | --- | --- | --- |
-| [MoganGeoLab/DscaPyRunTime](https://github.com/MoganGeoLab/DscaPyRunTime) | 一图通 DSCA Python 计算运行时（yizhangtu_runtime）—— WebSocket 客户端计算 worker + 空间分析算法集（baseServer / cloudEvent / dscServer / dsc / algs）；8 个大文件与 tester 测试附件不入库 | — |
+| [MoganGeoLab/DscaPyRunTime](https://github.com/MoganGeoLab/DscaPyRunTime) | DSCA 服务 python 计算运行时（yizhangtu_runtime）—— WebSocket 客户端计算 worker + 空间分析算法集（baseServer / cloudEvent / dscServer / dsc / algs）；8 个大文件与 tester 测试附件不入库 | — |
 
 共 **3** 个已发布的仓库。
 
