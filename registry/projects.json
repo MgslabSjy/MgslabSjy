@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-30T01:48:27Z",
+  "updated_at": "2026-12-30T02:08:06Z",
   "groups": [
     {
       "id": "chongqing",
@@ -74,10 +74,10 @@
     {
       "no": 7,
       "id": "dscaEnhanced.zip",
-      "name": "inbox/dscaEnhanced.zip",
+      "name": "DscAgent（原 inbox/dscaEnhanced.zip）",
       "group": "yizhangtu",
-      "status": "pending",
-      "note": "动态服务计算联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。"
+      "status": "active",
+      "note": "DscAgent（原 dscaEnhanced）：DSCA 的 Go 网关 dscServer + 内嵌 Vue 2 + Element UI 管理台（源码快照，上游 git 历史不入库，项目内旧名统一改为 DscAgent）；已提交为私有仓库 MoganGeoLab/DscAgent（2026-12-30，未发 Release）；109 个源码/文档/配置文件入库（约 0.7MB）；二进制（dscServer.exe、cmd/DscAgent.*.exe/.bin、mockrunner.exe）、views/node_modules/、cmd/static/、.gocache-review/、dsc_jobs/、_change/、上游 .git 与本机流程文件不入库（留在原包）；保持 private。"
     },
     {
       "no": 8,
@@ -114,10 +114,9 @@
         "#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）",
         "#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）",
         "#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）",
-        "#7 dscaEnhanced.zip"
+        "#7 DscAgent（dscaEnhanced.zip，Go 网关 + 管理台，已提交私有仓库，未发 Release）"
       ],
-      "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交；各组件对应关系与 #7 的说明待账号持有人后续补充。",
-      "pending": true
+      "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private，暂未发布 Release。"
     }
   ],
   "projects": [
@@ -267,6 +266,31 @@
         "vite",
         "leaflet",
         "echarts"
+      ],
+      "status": "active",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "dscaEnhanced.zip",
+      "no": 7,
+      "name": "DscAgent",
+      "repoName": "MoganGeoLab/DscAgent",
+      "repo": "https://github.com/MoganGeoLab/DscAgent",
+      "owner": "MoganGeoLab",
+      "group": "yizhangtu",
+      "description": "DscAgent（dscaEnhanced.zip）—— 动态服务计算（DSCA）Go 网关 dscServer（任务落盘、队列调度、握手重放、文件服务、只读目录树）+ 内嵌 Vue 2 + Element UI 管理台；按需拉起 Python runner，默认端口 18081",
+      "visibility": "private",
+      "tags": [
+        "yizhangtu",
+        "dsca",
+        "go",
+        "gateway",
+        "jobstore",
+        "websocket",
+        "vue2",
+        "element-ui",
+        "vite",
+        "jsonnet"
       ],
       "status": "active",
       "added_at": "2026-12-30"

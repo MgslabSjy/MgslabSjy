@@ -24,7 +24,7 @@
 | 04 | `yizhangtu_toolbox` | yizhangtu | completed | DscaToolbox · DSCA 开发与工具调用平台（原名 GeoToolkit，完成版、更新滞后）；已提交为私有仓库 MoganGeoLab/DscaToolboxFrontend（2026-12-30，未发 Release）；天地图 token 以占位符入库；保持 private。 |
 | 05 | `yizhangtu_toolbox_yanshou` | yizhangtu | active | DscaToolbox · DSCA 开发与工具调用平台（验收版，原名 GeoToolkit；从 toolbox 分出的最新版）；已作为独立私有仓库 MoganGeoLab/DscaToolboxFrontendPro 提交（2026-12-30，未发 Release；非 #4 的 yanshou 分支）；node_modules/dist/_backup/自身 zip/docs.zip/测试报告 PDF 不入库；天地图 token 以占位符入库；保持 private。 |
 | 06 | `yizhangtu_toolbox_yanshou_go_server` | yizhangtu | active | 专题范围时序监测分析工具（Go 服务，含内嵌 Vue 3 + Vite 前端，两个场景：耕地永农监测 #redline、临时用地变化图斑分析 #temporary）；已提交为独立私有仓库 MoganGeoLab/ToolboxGoServer（2026-12-30，未发 Release）；dist/、redline.exe、redline-linux、webdist/、node_modules/ 与真实 config.json 不入库，数据库账号口令以占位符入库（config.example.json）；保持 private。 |
-| 07 | `inbox/dscaEnhanced.zip` | yizhangtu | pending | 动态服务计算联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。 |
+| 07 | `DscAgent（原 inbox/dscaEnhanced.zip）` | yizhangtu | active | DscAgent（原 dscaEnhanced）：DSCA 的 Go 网关 dscServer + 内嵌 Vue 2 + Element UI 管理台（源码快照，上游 git 历史不入库，项目内旧名统一改为 DscAgent）；已提交为私有仓库 MoganGeoLab/DscAgent（2026-12-30，未发 Release）；109 个源码/文档/配置文件入库（约 0.7MB）；二进制（dscServer.exe、cmd/DscAgent.*.exe/.bin、mockrunner.exe）、views/node_modules/、cmd/static/、.gocache-review/、dsc_jobs/、_change/、上游 .git 与本机流程文件不入库（留在原包）；保持 private。 |
 | 08 | `desktopTools` | other | recorded | 基于 Electron 的工具，包内为打包产物（无工程源码）；先登记，暂不改。 |
 | 09 | `yizhangtu_docker_app` | other | recorded | dsca4.tar 启动相关文件与真实在用服务的数据；先登记，暂不改、不入库。 |
 
@@ -37,10 +37,10 @@
 - **成员**：`#1 CqSmartSite（cq-smart-site-selection，已完成并发布 v1.0.0）`、`#2 CqSmartSite3D（cq-smart-site-selection-3d，开发中，已提交私有仓库）`
 - **备注**：独立于其他项目。#1 为已完成并部署的版本（冻结，不再改动），已提交至组织 MoganGeoLab 下的私有仓库 MoganGeoLab/CqSmartSite 并发布 v1.0.0；#2 为开发中的 3D 版本，已提交至私有仓库 MoganGeoLab/CqSmartSite3D，两者互不关联。
 
-### 动态服务计算联合部署组（一体部署、多仓提交）（说明待补充）
+### 动态服务计算联合部署组（一体部署、多仓提交）
 
-- **成员**：`#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）`、`#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）`、`#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）`、`#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）`、`#7 dscaEnhanced.zip`
-- **备注**：部署时作为一体运行，但拆分为多个独立私有 git 仓库提交；各组件对应关系与 #7 的说明待账号持有人后续补充。
+- **成员**：`#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）`、`#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）`、`#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）`、`#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）`、`#7 DscAgent（dscaEnhanced.zip，Go 网关 + 管理台，已提交私有仓库，未发 Release）`
+- **备注**：部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private，暂未发布 Release。
 
 ## 📌 项目一览
 
@@ -63,8 +63,9 @@
 | [MoganGeoLab/DscaToolboxFrontend](https://github.com/MoganGeoLab/DscaToolboxFrontend) | DscaToolbox · DSCA 开发与工具调用平台（yizhangtu_toolbox，完成版）—— 工具箱 + 在线开发 + 文件管理 + 影像对比（Vue 3 + Element Plus + MapLibre GL）；天地图 token 以占位符入库 | — |
 | [MoganGeoLab/DscaToolboxFrontendPro](https://github.com/MoganGeoLab/DscaToolboxFrontendPro) | DscaToolbox · DSCA 开发与工具调用平台（验收版，yizhangtu_toolbox_yanshou）—— 工具箱 + 在线开发 + 文件管理 + 影像对比（Vue 3 + Element Plus + MapLibre GL）；天地图 token 以占位符入库 | — |
 | [MoganGeoLab/ToolboxGoServer](https://github.com/MoganGeoLab/ToolboxGoServer) | 专题范围时序监测分析工具（yizhangtu_toolbox_yanshou_go_server）—— 独立 Go 服务（PostGIS + Martin + 影像提取服务），内嵌 Vue 3 + Vite 前端；含耕地永农监测、临时用地变化图斑分析两个场景 | — |
+| [MoganGeoLab/DscAgent](https://github.com/MoganGeoLab/DscAgent) | DscAgent（dscaEnhanced.zip）—— 动态服务计算（DSCA）Go 网关 dscServer（任务落盘、队列调度、握手重放、文件服务、只读目录树）+ 内嵌 Vue 2 + Element UI 管理台；按需拉起 Python runner，默认端口 18081 | — |
 
-共 **6** 个已发布的仓库。
+共 **7** 个已发布的仓库。
 
 ## 📖 说明
 
