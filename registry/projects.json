@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-30T01:32:27Z",
+  "updated_at": "2026-12-30T01:48:27Z",
   "groups": [
     {
       "id": "chongqing",
@@ -69,7 +69,7 @@
       "name": "yizhangtu_toolbox_yanshou_go_server",
       "group": "yizhangtu",
       "status": "active",
-      "note": "从 yanshou 独立出来的 Go 服务（含内嵌前端 redline-monitor-frontend）；独立私有仓库。"
+      "note": "专题范围时序监测分析工具（Go 服务，含内嵌 Vue 3 + Vite 前端，两个场景：耕地永农监测 #redline、临时用地变化图斑分析 #temporary）；已提交为独立私有仓库 MoganGeoLab/ToolboxGoServer（2026-12-30，未发 Release）；dist/、redline.exe、redline-linux、webdist/、node_modules/ 与真实 config.json 不入库，数据库账号口令以占位符入库（config.example.json）；保持 private。"
     },
     {
       "no": 7,
@@ -113,7 +113,7 @@
         "#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）",
         "#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）",
         "#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）",
-        "#6 yizhangtu_toolbox_yanshou_go_server",
+        "#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）",
         "#7 dscaEnhanced.zip"
       ],
       "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交；各组件对应关系与 #7 的说明待账号持有人后续补充。",
@@ -240,6 +240,33 @@
         "remote-sensing",
         "toolbox",
         "frontend"
+      ],
+      "status": "active",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "yizhangtu_toolbox_yanshou_go_server",
+      "no": 6,
+      "name": "ToolboxGoServer",
+      "repoName": "MoganGeoLab/ToolboxGoServer",
+      "repo": "https://github.com/MoganGeoLab/ToolboxGoServer",
+      "owner": "MoganGeoLab",
+      "group": "yizhangtu",
+      "description": "专题范围时序监测分析工具（yizhangtu_toolbox_yanshou_go_server）—— 独立 Go 服务（PostGIS + Martin + 影像提取服务），内嵌 Vue 3 + Vite 前端；含耕地永农监测、临时用地变化图斑分析两个场景",
+      "visibility": "private",
+      "tags": [
+        "yizhangtu",
+        "dsca",
+        "go",
+        "postgis",
+        "martin",
+        "geospatial",
+        "remote-sensing",
+        "land-monitoring",
+        "vue3",
+        "vite",
+        "leaflet",
+        "echarts"
       ],
       "status": "active",
       "added_at": "2026-12-30"
