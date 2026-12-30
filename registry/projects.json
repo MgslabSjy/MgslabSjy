@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-30T02:08:06Z",
+  "updated_at": "2026-12-30T08:05:15Z",
   "groups": [
     {
       "id": "chongqing",
@@ -14,7 +14,7 @@
     {
       "id": "yizhangtu",
       "title": "动态服务计算（联合部署组）",
-      "description": "编号 3–7 部署时作为一体运行，但分为多个私有 git 仓库提交；详细说明待补充。"
+      "description": "编号 3–7、10：部署时作为一体运行，但分为多个私有 git 仓库提交；#10 为 DSCA 平台 Docker 化部署包。"
     },
     {
       "id": "other",
@@ -94,6 +94,14 @@
       "group": "other",
       "status": "recorded",
       "note": "dsca4.tar 启动相关文件与真实在用服务的数据；先登记，暂不改、不入库。"
+    },
+    {
+      "no": 10,
+      "id": "dsca-docker",
+      "name": "dsca-docker",
+      "group": "yizhangtu",
+      "status": "active",
+      "note": "DSCA 平台 Docker 化部署包（common/ + amd/ + arm/ + test/，支持容器内置 PostgreSQL 17 与外部瀚高数据库两种绑定方式）；已提交私有仓库 MoganGeoLab/DscaDocker（2026-12-30，未发 Release）；dscaEnhanced.*.bin、app.zip、config.jsonnet.json、__pycache__ 不入库；配置口令与内网地址按用户决定暂保留原值（private）；amd64 两种组合实测通过，arm64 两种组合待测；保持 private。"
     }
   ],
   "relations": [
@@ -114,9 +122,10 @@
         "#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）",
         "#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）",
         "#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）",
-        "#7 DscAgent（dscaEnhanced.zip，Go 网关 + 管理台，已提交私有仓库，未发 Release）"
+        "#7 DscAgent（dscaEnhanced.zip，Go 网关 + 管理台，已提交私有仓库，未发 Release）",
+        "#10 DscaDocker（dsca-docker，DSCA 平台 Docker 化部署包，已提交私有仓库，未发 Release；arm64 两组合待测）"
       ],
-      "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private，暂未发布 Release。"
+      "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private，暂未发布 Release；#10 DscaDocker 为 DSCA 部署包的 Docker 化封装（两架构共用镜像与 bin 脚本，业务库支持外部瀚高库或内置 PostgreSQL 17），不含二进制。"
     }
   ],
   "projects": [
@@ -291,6 +300,30 @@
         "element-ui",
         "vite",
         "jsonnet"
+      ],
+      "status": "active",
+      "added_at": "2026-12-30"
+    },
+    {
+      "id": "dsca-docker",
+      "no": 10,
+      "name": "DscaDocker",
+      "repoName": "MoganGeoLab/DscaDocker",
+      "repo": "https://github.com/MoganGeoLab/DscaDocker",
+      "owner": "MoganGeoLab",
+      "group": "yizhangtu",
+      "description": "DSCA 动态服务计算平台 Docker 化部署包（arm64/amd64，支持外部瀚高数据库或容器内置 PostgreSQL 17）—— 两架构共用镜像与 bin 启动脚本，含 4 组合测试脚本；二进制与 config.jsonnet.json 不入库",
+      "visibility": "private",
+      "tags": [
+        "yizhangtu",
+        "dsca",
+        "docker",
+        "deployment",
+        "postgresql",
+        "highgo",
+        "arm64",
+        "amd64",
+        "nginx"
       ],
       "status": "active",
       "added_at": "2026-12-30"

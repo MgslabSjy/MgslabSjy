@@ -27,8 +27,9 @@
 | 07 | `DscAgent（原 inbox/dscaEnhanced.zip）` | yizhangtu | active | DscAgent（原 dscaEnhanced）：DSCA 的 Go 网关 dscServer + 内嵌 Vue 2 + Element UI 管理台（源码快照，上游 git 历史不入库，项目内旧名统一改为 DscAgent）；已提交为私有仓库 MoganGeoLab/DscAgent（2026-12-30，未发 Release）；109 个源码/文档/配置文件入库（约 0.7MB）；二进制（dscServer.exe、cmd/DscAgent.*.exe/.bin、mockrunner.exe）、views/node_modules/、cmd/static/、.gocache-review/、dsc_jobs/、_change/、上游 .git 与本机流程文件不入库（留在原包）；保持 private。 |
 | 08 | `desktopTools` | other | recorded | 基于 Electron 的工具，包内为打包产物（无工程源码）；先登记，暂不改。 |
 | 09 | `yizhangtu_docker_app` | other | recorded | dsca4.tar 启动相关文件与真实在用服务的数据；先登记，暂不改、不入库。 |
+| 10 | `dsca-docker` | yizhangtu | active | DSCA 平台 Docker 化部署包（common/ + amd/ + arm/ + test/，支持容器内置 PostgreSQL 17 与外部瀚高数据库两种绑定方式）；已提交私有仓库 MoganGeoLab/DscaDocker（2026-12-30，未发 Release）；dscaEnhanced.*.bin、app.zip、config.jsonnet.json、__pycache__ 不入库；配置口令与内网地址按用户决定暂保留原值（private）；amd64 两种组合实测通过，arm64 两种组合待测；保持 private。 |
 
-共 **9** 个编号项目。
+共 **10** 个编号项目。
 
 ## 🧩 项目关系
 
@@ -39,8 +40,8 @@
 
 ### 动态服务计算联合部署组（一体部署、多仓提交）
 
-- **成员**：`#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）`、`#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）`、`#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）`、`#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）`、`#7 DscAgent（dscaEnhanced.zip，Go 网关 + 管理台，已提交私有仓库，未发 Release）`
-- **备注**：部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private，暂未发布 Release。
+- **成员**：`#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）`、`#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）`、`#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）`、`#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）`、`#7 DscAgent（dscaEnhanced.zip，Go 网关 + 管理台，已提交私有仓库，未发 Release）`、`#10 DscaDocker（dsca-docker，DSCA 平台 Docker 化部署包，已提交私有仓库，未发 Release；arm64 两组合待测）`
+- **备注**：部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private，暂未发布 Release；#10 DscaDocker 为 DSCA 部署包的 Docker 化封装（两架构共用镜像与 bin 脚本，业务库支持外部瀚高库或内置 PostgreSQL 17），不含二进制。
 
 ## 📌 项目一览
 
@@ -55,7 +56,7 @@
 
 ### 动态服务计算（联合部署组）
 
-编号 3–7 部署时作为一体运行，但分为多个私有 git 仓库提交；详细说明待补充。
+编号 3–7、10：部署时作为一体运行，但分为多个私有 git 仓库提交；#10 为 DSCA 平台 Docker 化部署包。
 
 | 仓库 | 说明 | 最新版本 |
 | --- | --- | --- |
@@ -64,8 +65,9 @@
 | [MoganGeoLab/DscaToolboxFrontendPro](https://github.com/MoganGeoLab/DscaToolboxFrontendPro) | DscaToolbox · DSCA 开发与工具调用平台（验收版，yizhangtu_toolbox_yanshou）—— 工具箱 + 在线开发 + 文件管理 + 影像对比（Vue 3 + Element Plus + MapLibre GL）；天地图 token 以占位符入库 | — |
 | [MoganGeoLab/ToolboxGoServer](https://github.com/MoganGeoLab/ToolboxGoServer) | 专题范围时序监测分析工具（yizhangtu_toolbox_yanshou_go_server）—— 独立 Go 服务（PostGIS + Martin + 影像提取服务），内嵌 Vue 3 + Vite 前端；含耕地永农监测、临时用地变化图斑分析两个场景 | — |
 | [MoganGeoLab/DscAgent](https://github.com/MoganGeoLab/DscAgent) | DscAgent（dscaEnhanced.zip）—— 动态服务计算（DSCA）Go 网关 dscServer（任务落盘、队列调度、握手重放、文件服务、只读目录树）+ 内嵌 Vue 2 + Element UI 管理台；按需拉起 Python runner，默认端口 18081 | — |
+| [MoganGeoLab/DscaDocker](https://github.com/MoganGeoLab/DscaDocker) | DSCA 动态服务计算平台 Docker 化部署包（arm64/amd64，支持外部瀚高数据库或容器内置 PostgreSQL 17）—— 两架构共用镜像与 bin 启动脚本，含 4 组合测试脚本；二进制与 config.jsonnet.json 不入库 | — |
 
-共 **7** 个已发布的仓库。
+共 **8** 个已发布的仓库。
 
 ## 📖 说明
 
