@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-30T09:35:57Z",
+  "updated_at": "2026-12-30T12:44:46Z",
   "groups": [
     {
       "id": "chongqing",
@@ -19,7 +19,7 @@
     {
       "id": "other",
       "title": "其他保留项（仅登记）",
-      "description": "先登记、暂不拆分与提交的项目。"
+      "description": "先登记、暂不拆分与提交的项目；含独立于其他分组的项目（#8/#9/#11 等）。"
     }
   ],
   "numbering": [
@@ -102,6 +102,14 @@
       "group": "yizhangtu",
       "status": "active",
       "note": "DSCA 平台 Docker 化部署包（common/ + amd/ + arm/ + test/，支持容器内置 PostgreSQL 17 与外部瀚高数据库两种绑定方式）；已提交私有仓库 MoganGeoLab/DscaDocker（2026-12-30；已发 Release v.otb 镜像 OTB 3 个归档，供 exec/otb-911-linux/ 使用；Release surtgis 镜像 SurtGis v1.10.0 Linux ARM64 可执行文件，供 exec/rasterLayer/surtgis 使用）；dscaEnhanced.*.bin、app.zip、config.jsonnet.json、__pycache__ 不入库；配置口令与内网地址按用户决定暂保留原值（private）；amd64 两种组合实测通过，arm64 两种组合待测；保持 private。"
+    },
+    {
+      "no": 11,
+      "id": "public-vector",
+      "name": "publicVector",
+      "group": "other",
+      "status": "recorded",
+      "note": "Martin 的独立管理软件（用户单独开发）；新的独立项目，不归入 chongqing 或 yizhangtu；仅登记，待后续提供源码/资料再梳理。"
     }
   ],
   "relations": [
@@ -126,6 +134,14 @@
         "#10 DscaDocker（dsca-docker，DSCA 平台 Docker 化部署包，已提交私有仓库，已发 Release v.otb 镜像 OTB 3 个归档、surtgis 镜像 SurtGis ARM64 可执行文件；arm64 两组合待测）"
       ],
       "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private；#10 DscaDocker 已发布 Release v.otb（镜像 OTB 3 个归档，供 exec/otb-911-linux/ 使用）与 surtgis（镜像 SurtGis v1.10.0 Linux ARM64 可执行文件，供 exec/rasterLayer/surtgis 使用，含上游说明原文），其余暂未发布 Release；#10 DscaDocker 为 DSCA 部署包的 Docker 化封装（两架构共用镜像与 bin 脚本，业务库支持外部瀚高库或内置 PostgreSQL 17），OTB 解压实体、surtgis 可执行文件与 dscaEnhanced 等二进制仍不入库。"
+    },
+    {
+      "id": "publicVector",
+      "title": "publicVector（独立项目）",
+      "members": [
+        "#11 publicVector（Martin 管理软件）"
+      ],
+      "note": "独立于 chongqing 与动态服务计算联合部署组；Martin 的管理软件，由用户单独开发，先登记，待后续提供源码/资料再推进。"
     }
   ],
   "projects": [

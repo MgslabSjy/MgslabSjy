@@ -28,8 +28,9 @@
 | 08 | `desktopTools` | other | recorded | 基于 Electron 的工具，包内为打包产物（无工程源码）；先登记，暂不改。 |
 | 09 | `yizhangtu_docker_app` | other | recorded | dsca4.tar 启动相关文件与真实在用服务的数据；先登记，暂不改、不入库。 |
 | 10 | `dsca-docker` | yizhangtu | active | DSCA 平台 Docker 化部署包（common/ + amd/ + arm/ + test/，支持容器内置 PostgreSQL 17 与外部瀚高数据库两种绑定方式）；已提交私有仓库 MoganGeoLab/DscaDocker（2026-12-30；已发 Release v.otb 镜像 OTB 3 个归档，供 exec/otb-911-linux/ 使用；Release surtgis 镜像 SurtGis v1.10.0 Linux ARM64 可执行文件，供 exec/rasterLayer/surtgis 使用）；dscaEnhanced.*.bin、app.zip、config.jsonnet.json、__pycache__ 不入库；配置口令与内网地址按用户决定暂保留原值（private）；amd64 两种组合实测通过，arm64 两种组合待测；保持 private。 |
+| 11 | `publicVector` | other | recorded | Martin 的独立管理软件（用户单独开发）；新的独立项目，不归入 chongqing 或 yizhangtu；仅登记，待后续提供源码/资料再梳理。 |
 
-共 **10** 个编号项目。
+共 **11** 个编号项目。
 
 ## 🧩 项目关系
 
@@ -42,6 +43,11 @@
 
 - **成员**：`#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）`、`#4 DscaToolboxFrontend（yizhangtu_toolbox，DscaToolbox 完成版，已提交私有仓库，未发 Release）`、`#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）`、`#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）`、`#7 DscAgent（dscaEnhanced.zip，Go 网关 + 管理台，已提交私有仓库，未发 Release）`、`#10 DscaDocker（dsca-docker，DSCA 平台 Docker 化部署包，已提交私有仓库，已发 Release v.otb 镜像 OTB 3 个归档、surtgis 镜像 SurtGis ARM64 可执行文件；arm64 两组合待测）`
 - **备注**：部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private；#10 DscaDocker 已发布 Release v.otb（镜像 OTB 3 个归档，供 exec/otb-911-linux/ 使用）与 surtgis（镜像 SurtGis v1.10.0 Linux ARM64 可执行文件，供 exec/rasterLayer/surtgis 使用，含上游说明原文），其余暂未发布 Release；#10 DscaDocker 为 DSCA 部署包的 Docker 化封装（两架构共用镜像与 bin 脚本，业务库支持外部瀚高库或内置 PostgreSQL 17），OTB 解压实体、surtgis 可执行文件与 dscaEnhanced 等二进制仍不入库。
+
+### publicVector（独立项目）
+
+- **成员**：`#11 publicVector（Martin 管理软件）`
+- **备注**：独立于 chongqing 与动态服务计算联合部署组；Martin 的管理软件，由用户单独开发，先登记，待后续提供源码/资料再推进。
 
 ## 📌 项目一览
 
