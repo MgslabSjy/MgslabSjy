@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-30T00:58:49Z",
+  "updated_at": "2026-12-30T01:03:06Z",
   "groups": [
     {
       "id": "chongqing",
@@ -13,7 +13,7 @@
     },
     {
       "id": "yizhangtu",
-      "title": "一图通（联合部署组）",
+      "title": "动态服务计算（联合部署组）",
       "description": "编号 3–7 部署时作为一体运行，但分为多个私有 git 仓库提交；详细说明待补充。"
     },
     {
@@ -77,7 +77,7 @@
       "name": "inbox/dscaEnhanced.zip",
       "group": "yizhangtu",
       "status": "pending",
-      "note": "一图通联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。"
+      "note": "动态服务计算联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。"
     },
     {
       "no": 8,
@@ -108,7 +108,7 @@
     },
     {
       "id": "yizhangtu",
-      "title": "一图通联合部署组（一体部署、多仓提交）",
+      "title": "动态服务计算联合部署组（一体部署、多仓提交）",
       "members": [
         "#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）",
         "#4 yizhangtu_toolbox（GeoToolkit 完成版）",

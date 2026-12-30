@@ -24,7 +24,7 @@
 | 04 | `yizhangtu_toolbox` | yizhangtu | completed | GeoToolkit 完整版（更新滞后），当作完成版本提交；拟为 geotoolkit 仓库 main 分支。 |
 | 05 | `yizhangtu_toolbox_yanshou` | yizhangtu | active | GeoToolkit 从 toolbox 分出的最新版（验收版）；拟为 geotoolkit 仓库新分支 yanshou。 |
 | 06 | `yizhangtu_toolbox_yanshou_go_server` | yizhangtu | active | 从 yanshou 独立出来的 Go 服务（含内嵌前端 redline-monitor-frontend）；独立私有仓库。 |
-| 07 | `inbox/dscaEnhanced.zip` | yizhangtu | pending | 一图通联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。 |
+| 07 | `inbox/dscaEnhanced.zip` | yizhangtu | pending | 动态服务计算联合部署组的配套镜像/运行包（265.8MB），尚未分析；后续确认用途与去向。 |
 | 08 | `desktopTools` | other | recorded | 基于 Electron 的工具，包内为打包产物（无工程源码）；先登记，暂不改。 |
 | 09 | `yizhangtu_docker_app` | other | recorded | dsca4.tar 启动相关文件与真实在用服务的数据；先登记，暂不改、不入库。 |
 
@@ -37,7 +37,7 @@
 - **成员**：`#1 CqSmartSite（cq-smart-site-selection，已完成并发布 v1.0.0）`、`#2 CqSmartSite3D（cq-smart-site-selection-3d，开发中，已提交私有仓库）`
 - **备注**：独立于其他项目。#1 为已完成并部署的版本（冻结，不再改动），已提交至组织 MoganGeoLab 下的私有仓库 MoganGeoLab/CqSmartSite 并发布 v1.0.0；#2 为开发中的 3D 版本，已提交至私有仓库 MoganGeoLab/CqSmartSite3D，两者互不关联。
 
-### 一图通联合部署组（一体部署、多仓提交）（说明待补充）
+### 动态服务计算联合部署组（一体部署、多仓提交）（说明待补充）
 
 - **成员**：`#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）`、`#4 yizhangtu_toolbox（GeoToolkit 完成版）`、`#5 yizhangtu_toolbox_yanshou（GeoToolkit 验收版）`、`#6 yizhangtu_toolbox_yanshou_go_server`、`#7 dscaEnhanced.zip`
 - **备注**：部署时作为一体运行，但拆分为多个独立私有 git 仓库提交；各组件对应关系与 #7 的说明待账号持有人后续补充。
@@ -53,7 +53,7 @@
 | [MoganGeoLab/CqSmartSite](https://github.com/MoganGeoLab/CqSmartSite) | 产业选址智能体（一期）· 重庆智慧选址 —— 已完成并部署版本的冻结归档（Vue 3 + Vite + TypeScript + MapLibre GL） | [v1.0.0](https://github.com/MoganGeoLab/CqSmartSite/releases/tag/v1.0.0) |
 | [MoganGeoLab/CqSmartSite3D](https://github.com/MoganGeoLab/CqSmartSite3D) | 产业选址智能体（一期）· 重庆智慧选址 3D 版本（CqSmartSite3D）—— 开发中（Vue 3 + Vite + TypeScript + MaTalKs / maptalks-gl） | — |
 
-### 一图通（联合部署组）
+### 动态服务计算（联合部署组）
 
 编号 3–7 部署时作为一体运行，但分为多个私有 git 仓库提交；详细说明待补充。
 
