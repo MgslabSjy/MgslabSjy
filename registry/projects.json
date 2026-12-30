@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-29T13:44:29Z",
+  "updated_at": "2026-12-30T00:54:36Z",
   "groups": [
     {
       "id": "chongqing",
@@ -45,7 +45,7 @@
       "name": "yizhangtu_runtime",
       "group": "yizhangtu",
       "status": "active",
-      "note": "dsca4.tar 的运行时源码，一个整体；大文件与模块待逐个对接后提交。"
+      "note": "dsca4.tar 的运行时源码（一个整体）；已提交为私有仓库 MoganGeoLab/DscaPyRunTime（2026-12-30，未发 Release）；8 个 >50MB 大文件与 tester 测试附件不入库（已记录到 .gitignore，留在原包）；保持 private。"
     },
     {
       "no": 4,
@@ -110,7 +110,7 @@
       "id": "yizhangtu",
       "title": "一图通联合部署组（一体部署、多仓提交）",
       "members": [
-        "#3 yizhangtu_runtime",
+        "#3 DscaPyRunTime（yizhangtu_runtime，已提交私有仓库，未发 Release）",
         "#4 yizhangtu_toolbox（GeoToolkit 完成版）",
         "#5 yizhangtu_toolbox_yanshou（GeoToolkit 验收版）",
         "#6 yizhangtu_toolbox_yanshou_go_server",
@@ -169,6 +169,30 @@
       ],
       "status": "active",
       "added_at": "2026-12-29"
+    },
+    {
+      "id": "yizhangtu_runtime",
+      "no": 3,
+      "name": "DscaPyRunTime",
+      "repoName": "MoganGeoLab/DscaPyRunTime",
+      "repo": "https://github.com/MoganGeoLab/DscaPyRunTime",
+      "owner": "MoganGeoLab",
+      "group": "yizhangtu",
+      "description": "一图通 DSCA Python 计算运行时（yizhangtu_runtime）—— WebSocket 客户端计算 worker + 空间分析算法集（baseServer / cloudEvent / dscServer / dsc / algs）；8 个大文件与 tester 测试附件不入库",
+      "visibility": "private",
+      "tags": [
+        "yizhangtu",
+        "dsca",
+        "python",
+        "websocket",
+        "postgis",
+        "geospatial",
+        "qgis",
+        "runtime",
+        "spatial-analysis"
+      ],
+      "status": "active",
+      "added_at": "2026-12-30"
     }
   ],
   "note": "个人资料仓库 MgslabSjy/MgslabSjy 是唯一主入口；除它以外，所有项目仓库默认 private；项目仓库位于组织 MoganGeoLab 下（原 MgslabSjy 名下的项目已迁移）；项目关系见 relations，沟通用项目编号见 numbering（对应 plans/NN-xxx/README.md）。"
