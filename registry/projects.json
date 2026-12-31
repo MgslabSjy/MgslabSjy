@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-31T03:53:42Z",
+  "updated_at": "2026-12-31T05:12:43Z",
   "groups": [
     {
       "id": "chongqing",
@@ -101,7 +101,7 @@
       "name": "dsca-docker",
       "group": "yizhangtu",
       "status": "active",
-      "note": "DSCA 平台 Docker 化部署包（common/ + amd/ + arm/ + test/，支持容器内置 PostgreSQL 17 与外部瀚高数据库两种绑定方式）；已提交私有仓库 MoganGeoLab/DscaDocker（2026-12-30；已发 Release v.otb 镜像 OTB 3 个归档，供 exec/otb-911-linux/ 使用；Release surtgis 镜像 SurtGis v1.10.0 Linux ARM64 可执行文件，供 exec/rasterLayer/surtgis 使用；Release martin 镜像 Martin v1.14.0 Linux glibc 归档（x86_64、aarch64）与运行时 libuv.so.1，供 exec/vectorLayer/ 使用；Release assert-data 分包托管 assert_data 测试数据（8 个 zip，73 个文件约 1.30 GiB，解压合并到 exec/assert_data/；Deepness 10 个模型不随包分发，需运行 download_models.bat/.sh 下载）；runner 与算法代码已入库 common/app/exec/dsca/runner/，460 个文件）；dscaEnhanced.*.bin、app.zip、config.jsonnet.json、__pycache__ 不入库；配置口令与内网地址按用户决定暂保留原值（private）；amd64 两种组合实测通过，arm64 两种组合待测；保持 private。"
+      "note": "DSCA 平台 Docker 化部署包（common/ + amd/ + arm/ + test/，支持容器内置 PostgreSQL 17 与外部瀚高数据库两种绑定方式）；已提交私有仓库 MoganGeoLab/DscaDocker（2026-12-30；已发 Release v.otb 镜像 OTB 3 个归档，供 exec/otb-911-linux/ 使用；Release surtgis 镜像 SurtGis v1.10.0 Linux ARM64 可执行文件，供 exec/rasterLayer/surtgis 使用；Release martin 镜像 Martin v1.14.0 Linux glibc 归档（x86_64、aarch64）与运行时 libuv.so.1，供 exec/vectorLayer/ 使用；Release assert-data 分包托管 assert_data 测试数据（8 个 zip，73 个文件约 1.30 GiB，解压合并到 exec/assert_data/；Deepness 10 个模型不随包分发，需运行 download_models.bat/.sh 下载）；Release deploy 提供部署引导脚本 dsca-ai-bootstrap.ps1、deploy/README.md 与 AI_DEPLOY_CONTEXT.example.md（在干净 Windows 电脑上配置 token、克隆依赖项目并生成 AI 部署上下文）；runner 与算法代码已入库 common/app/exec/dsca/runner/，460 个文件）；dscaEnhanced.*.bin、app.zip、config.jsonnet.json、__pycache__ 不入库；配置口令与内网地址按用户决定暂保留原值（private）；amd64 两种组合实测通过，arm64 两种组合待测；保持 private。"
     },
     {
       "no": 11,
@@ -131,9 +131,9 @@
         "#5 DscaToolboxFrontendPro（yizhangtu_toolbox_yanshou，DscaToolbox 验收版，已提交私有仓库，未发 Release）",
         "#6 ToolboxGoServer（yizhangtu_toolbox_yanshou_go_server，Go 服务，已提交私有仓库，未发 Release）",
         "#7 DscAgent（dscaEnhanced.zip，Go 网关 + 管理台，已提交私有仓库，未发 Release）",
-        "#10 DscaDocker（dsca-docker，DSCA 平台 Docker 化部署包，已提交私有仓库，已发 Release v.otb 镜像 OTB 3 个归档、surtgis 镜像 SurtGis ARM64 可执行文件、martin 镜像 Martin v1.14.0 官方归档与 libuv.so.1 运行时、assert-data 分包托管 assert_data 测试数据；arm64 两组合待测）"
+        "#10 DscaDocker（dsca-docker，DSCA 平台 Docker 化部署包，已提交私有仓库，已发 Release v.otb 镜像 OTB 3 个归档、surtgis 镜像 SurtGis ARM64 可执行文件、martin 镜像 Martin v1.14.0 官方归档与 libuv.so.1 运行时、assert-data 分包托管 assert_data 测试数据、deploy 部署引导脚本；arm64 两组合待测）"
       ],
-      "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private；#10 DscaDocker 已发布 Release v.otb（镜像 OTB 3 个归档，供 exec/otb-911-linux/ 使用）与 surtgis（镜像 SurtGis v1.10.0 Linux ARM64 可执行文件，供 exec/rasterLayer/surtgis 使用，含上游说明原文）与 martin（镜像 Martin v1.14.0 Linux glibc x86_64/aarch64 归档及运行时 libuv.so.1，供 exec/vectorLayer/ 使用）与 assert-data（分包托管 assert_data 测试数据 8 个 zip、73 个文件约 1.30 GiB，解压合并到 exec/assert_data/；Deepness 10 个模型需运行 download_models 脚本下载），其余暂未发布 Release；#10 DscaDocker 为 DSCA 部署包的 Docker 化封装（两架构共用镜像与 bin 脚本，业务库支持外部瀚高库或内置 PostgreSQL 17），OTB 解压实体、surtgis 可执行文件、Martin 官方二进制与 libuv.so.1、dscaEnhanced 等二进制仍不入库。"
+      "note": "部署时作为一体运行，但拆分为多个独立私有 git 仓库提交：DscAgent（#7）为 Go 网关 dscServer，按需拉起 #3 DscaPyRunTime 的 Python runner；#4/#5 为其前端管理台；#6 为同组独立 Go 服务（源码无互相引用）。各仓库均保持 private；#10 DscaDocker 已发布 Release v.otb（镜像 OTB 3 个归档，供 exec/otb-911-linux/ 使用）与 surtgis（镜像 SurtGis v1.10.0 Linux ARM64 可执行文件，供 exec/rasterLayer/surtgis 使用，含上游说明原文）与 martin（镜像 Martin v1.14.0 Linux glibc x86_64/aarch64 归档及运行时 libuv.so.1，供 exec/vectorLayer/ 使用）与 assert-data（分包托管 assert_data 测试数据 8 个 zip、73 个文件约 1.30 GiB，解压合并到 exec/assert_data/；Deepness 10 个模型需运行 download_models 脚本下载）与 deploy（部署引导脚本 dsca-ai-bootstrap.ps1 + 使用说明 + AI 部署上下文示例），其余暂未发布 Release；#10 DscaDocker 为 DSCA 部署包的 Docker 化封装（两架构共用镜像与 bin 脚本，业务库支持外部瀚高库或内置 PostgreSQL 17），OTB 解压实体、surtgis 可执行文件、Martin 官方二进制与 libuv.so.1、dscaEnhanced 等二进制仍不入库。"
     },
     {
       "id": "publicVector",
@@ -328,10 +328,10 @@
       "repo": "https://github.com/MoganGeoLab/DscaDocker",
       "owner": "MoganGeoLab",
       "group": "yizhangtu",
-      "description": "DSCA 动态服务计算平台 Docker 化部署包（arm64/amd64，支持外部瀚高数据库或容器内置 PostgreSQL 17）—— 两架构共用镜像与 bin 启动脚本，含 4 组合测试脚本；runner 与算法代码已入库（common/app/exec/dsca/runner/，460 个文件）；二进制与 config.jsonnet.json 不入库；Release 提供 v.otb（OTB 3 个归档）、surtgis（SurtGis ARM64 可执行文件）、martin（Martin v1.14.0 Linux x86_64/aarch64 归档 + libuv.so.1 运行时）与 assert-data（assert_data 测试数据 8 个分包 zip，73 个文件约 1.30 GiB，解压合并到 exec/assert_data/；Deepness 10 个模型需运行 download_models 脚本下载）",
+      "description": "DSCA 动态服务计算平台 Docker 化部署包（arm64/amd64，支持外部瀚高数据库或容器内置 PostgreSQL 17）—— 两架构共用镜像与 bin 启动脚本，含 4 组合测试脚本；runner 与算法代码已入库（common/app/exec/dsca/runner/，460 个文件）；二进制与 config.jsonnet.json 不入库；Release 提供 v.otb（OTB 3 个归档）、surtgis（SurtGis ARM64 可执行文件）、martin（Martin v1.14.0 Linux x86_64/aarch64 归档 + libuv.so.1 运行时）、assert-data（assert_data 测试数据 8 个分包 zip，73 个文件约 1.30 GiB，解压合并到 exec/assert_data/；Deepness 10 个模型需运行 download_models 脚本下载）与 deploy（部署引导脚本 dsca-ai-bootstrap.ps1 + 使用说明 + AI 部署上下文示例，用于在干净 Windows 电脑配置 token、克隆依赖项目并生成 AI 部署上下文）",
       "latestRelease": {
-        "tag": "assert-data",
-        "url": "https://github.com/MoganGeoLab/DscaDocker/releases/tag/assert-data"
+        "tag": "deploy",
+        "url": "https://github.com/MoganGeoLab/DscaDocker/releases/tag/deploy"
       },
       "visibility": "private",
       "tags": [
@@ -347,7 +347,8 @@
         "otb",
         "surtgis",
         "martin",
-        "assert-data"
+        "assert-data",
+        "deploy"
       ],
       "status": "active",
       "added_at": "2026-12-30"
