@@ -4,7 +4,7 @@
   "profile_repo": "MgslabSjy",
   "org": "MoganGeoLab",
   "default_visibility": "private",
-  "updated_at": "2026-12-31T05:12:43Z",
+  "updated_at": "2026-12-31T09:16:26Z",
   "groups": [
     {
       "id": "chongqing",
@@ -328,7 +328,7 @@
       "repo": "https://github.com/MoganGeoLab/DscaDocker",
       "owner": "MoganGeoLab",
       "group": "yizhangtu",
-      "description": "DSCA 动态服务计算平台 Docker 化部署包（arm64/amd64，支持外部瀚高数据库或容器内置 PostgreSQL 17）—— 两架构共用镜像与 bin 启动脚本，含 4 组合测试脚本；runner 与算法代码已入库（common/app/exec/dsca/runner/，460 个文件）；二进制与 config.jsonnet.json 不入库；Release 提供 v.otb（OTB 3 个归档）、surtgis（SurtGis ARM64 可执行文件）、martin（Martin v1.14.0 Linux x86_64/aarch64 归档 + libuv.so.1 运行时）、assert-data（assert_data 测试数据 8 个分包 zip，73 个文件约 1.30 GiB，解压合并到 exec/assert_data/；Deepness 10 个模型需运行 download_models 脚本下载）与 deploy（部署引导脚本 dsca-ai-bootstrap.ps1 + 使用说明 + AI 部署上下文示例，用于在干净 Windows 电脑配置 token、克隆依赖项目并生成 AI 部署上下文）",
+      "description": "DSCA 动态服务计算平台 Docker 化部署包（arm64/amd64，支持外部瀚高数据库或容器内置 PostgreSQL 17）—— 两架构共用镜像与 bin 启动脚本，含 4 组合测试脚本；runner 与算法代码已入库（common/app/exec/dsca/runner/，460 个文件）；二进制与 config.jsonnet.json 不入库；Release 提供 v.otb（OTB 3 个归档）、surtgis（SurtGis ARM64 可执行文件）、martin（Martin v1.14.0 Linux x86_64/aarch64 归档 + libuv.so.1 运行时）、assert-data（assert_data 测试数据 8 个分包 zip，73 个文件约 1.30 GiB，解压合并到 exec/assert_data/；Deepness 10 个模型需运行 download_models 脚本下载）与 deploy（部署引导脚本 dsca-ai-bootstrap.ps1 + 使用说明 + AI 部署上下文示例，用于在干净 Windows 电脑配置 token、克隆依赖项目并生成 AI 部署上下文；脚本与示例含数据库环境变量配置说明）与 deploy.local（离线部署包：人工准备清单 README.md、离线 AI 部署上下文 AI_DEPLOY_CONTEXT.md、空目录骨架 deploy-local.zip，供无法联网的目标电脑离线部署）",
       "latestRelease": {
         "tag": "deploy",
         "url": "https://github.com/MoganGeoLab/DscaDocker/releases/tag/deploy"
